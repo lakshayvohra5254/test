@@ -10,7 +10,7 @@ class QuickSort
     
             if (a[j] <= pivot)
             {
-                i++;
+                i = i +1;
 
                 int temp = a[i];
                 a[i] = a[j];
